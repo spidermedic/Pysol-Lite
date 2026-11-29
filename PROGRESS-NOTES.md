@@ -1609,3 +1609,10 @@ Review of the dialog (left: Search box, Advanced button, Category drop-down, gam
 - `data/cardset-hi-res-1` removed (moved to the Trash). New `data/cardset-hi-res-standard`, built from the source folder `hi-res-standard/`: 52 cards plus 2 jokers (`01z` black, `02z` red), backs red (default), blue, green, brown, 168x226. `config.txt` and `shade.png` were made here. `.gitignore`, `MANIFEST.in`, `android_app/stage.py` and `scripts/prune_card_backs.py` name the new folder. The source folder `hi-res-standard/` is left untracked.
 - Built (Python 3.14.10, Tk 9, arm64, ad-hoc signed) and installed; `codesign -v` passes. The cards have not been checked on screen, and the Android build was not redone.
 - Open: the artwork's source and license are not recorded in `THIRD-PARTY-LICENSES.md` or the help page.
+
+## 149. Cardset: Hi-Res Standard clubs and spades updated (2026-11-29)
+
+- Copied the 26 new club and spade faces (smaller indices and pips) from `hi-res-standard/` into `data/cardset-hi-res-standard`. Hearts, diamonds, jokers and backs in the source folder were already identical to the committed ones.
+- Hearts and diamonds still have the larger indices and pips, so the red and black suits do not match.
+- Rebuilt and installed; `codesign -v` passes and the installed cardset matches `data/`. Not checked on screen in the app; the Android build was not redone. Committed and pushed on `android-spike` on 2026-11-29.
+- Later the same day: the 13 club faces changed again in `hi-res-standard/`; copied, rebuilt and installed the same way. Hearts and diamonds are still unchanged.
