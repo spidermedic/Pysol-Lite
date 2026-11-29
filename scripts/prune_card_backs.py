@@ -22,6 +22,7 @@ import sys
 KEEP_CARDSETS = {
     'cardset-standard',               # 52/54 card French decks (jokers too)
     'cardset-uni-mahjongg',           # Mahjongg
+    'cardset-hi-res-standard',        # 54 cards, 168x226 PNG
 }
 
 # cardset directory -> backs to keep besides the default one.
@@ -30,6 +31,8 @@ KEEP = {
     'cardset-standard': ['back101.gif', 'back102.gif', 'back111.gif',
                          'back121.gif', 'back122.gif', 'back191.gif',
                          'back192.gif'],
+    'cardset-hi-res-standard': ['back-blue.png', 'back-green.png',
+                                'back-brown.png'],
 }
 
 

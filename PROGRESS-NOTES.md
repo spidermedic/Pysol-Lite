@@ -1603,3 +1603,9 @@ Review of the dialog (left: Search box, Advanced button, Category drop-down, gam
 - Still open: Open/Save, sound, a real win, other games by touch, light/dark following the system, iOS, GPL/App Store.
 - Toolbar size: icons about 80% of before; in portrait a slimmer top bar (0.058 of the height), larger padding, no Rules button (it is in Help > "Rules for this game"), equal-width slots so the icons are evenly spaced. Landscape keeps all eight buttons. Not yet checked: the bottom-toolbar option in portrait, rotating back to landscape after portrait.
 - Next time: Open/Save, sound (silent), a real win, other games by touch, light/dark following the system, iOS (needs Xcode), GPL/App Store question; `android-spike` is not merged to `master`.
+
+## 148. Cardset: Hi-Res Standard replaces Hi-Res 1 (2026-11-28)
+
+- `data/cardset-hi-res-1` removed (moved to the Trash). New `data/cardset-hi-res-standard`, built from the source folder `hi-res-standard/`: 52 cards plus 2 jokers (`01z` black, `02z` red), backs red (default), blue, green, brown, 168x226. `config.txt` and `shade.png` were made here. `.gitignore`, `MANIFEST.in`, `android_app/stage.py` and `scripts/prune_card_backs.py` name the new folder. The source folder `hi-res-standard/` is left untracked.
+- Built (Python 3.14.10, Tk 9, arm64, ad-hoc signed) and installed; `codesign -v` passes. The cards have not been checked on screen, and the Android build was not redone.
+- Open: the artwork's source and license are not recorded in `THIRD-PARTY-LICENSES.md` or the help page.
