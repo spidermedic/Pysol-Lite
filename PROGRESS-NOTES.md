@@ -1622,3 +1622,7 @@ Review of the dialog (left: Search box, Advanced button, Category drop-down, gam
 - Copied the 26 new heart and diamond faces from `hi-res-standard/` into `data/cardset-hi-res-standard`. Clubs, spades, jokers and backs in the source folder were already identical to the committed ones.
 - Rebuilt (arm64, ad-hoc signed) and installed; `codesign -v` passes and the installed cardset matches `data/`. Not checked on screen in the app; the Android build was not redone. Not committed.
 - Later on 2026-12-01: all 13 heart faces and the six of diamonds changed again in `hi-res-standard/`; copied, rebuilt and installed the same way. Not committed.
+
+## 150b. Cardset: Hi-Res Standard 2x added (2026-12-01)
+
+- New `data/cardset-hi-res-2x` ("Hi-Res Standard 2x"), 336x452: the 52 faces come from the 2x export in `hi-res-2/`. Jokers, the four backs and `shade.png` are the 168x226 ones **upscaled 2x with Lanczos** (so they are still soft); they need a real 2x export. `config.txt` is the old one with sizes and offsets doubled. Registered in `.gitignore`, `MANIFEST.in`, `android_app/stage.py` and `scripts/prune_card_backs.py`. Old Hi-Res Standard is kept for comparison. Built and installed; not yet looked at on screen, not committed, Android not rebuilt.

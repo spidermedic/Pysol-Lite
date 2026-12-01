@@ -55,7 +55,7 @@ def main():
     data = os.path.join(STAGE, 'data')
     os.makedirs(data)
     for name in ('images', 'sound', 'html', 'cardset-uni-mahjongg',
-                 'cardset-hi-res-standard'):
+                 'cardset-hi-res-standard', 'cardset-hi-res-2x'):
         shutil.copytree(os.path.join(ROOT, 'data', name),
                         os.path.join(data, name), ignore=ignore_data)
     convert_cardset(os.path.join(ROOT, 'data', 'cardset-standard'),

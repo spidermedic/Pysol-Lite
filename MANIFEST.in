@@ -37,6 +37,7 @@ graft data/sound
 graft data/cardset-standard
 graft data/cardset-uni-mahjongg
 graft data/cardset-hi-res-standard
+graft data/cardset-hi-res-2x
 ##
 ## exclude dirs
 ##
