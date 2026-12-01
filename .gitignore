@@ -5,8 +5,6 @@
 /data/cardset-*/
 !/data/cardset-standard/
 !/data/cardset-uni-mahjongg/
-!/data/cardset-hi-res-standard/
-!/data/cardset-hi-res-2x/
 /data/html/*
 /data/html [0-9]*/
 /dist/*

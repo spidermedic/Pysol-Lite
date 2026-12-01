@@ -1,6 +1,0 @@
-PySolFC solitaire cardset;7;.png;1;54;7;0;1;0
-hi-res-standard-2x;Hi-Res Standard 2x
-336 452 16
-66 86 34 34
-back-red.png
-back-red.png;back-blue.png;back-green.png;back-brown.png
