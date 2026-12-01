@@ -1616,3 +1616,9 @@ Review of the dialog (left: Search box, Advanced button, Category drop-down, gam
 - Hearts and diamonds still have the larger indices and pips, so the red and black suits do not match.
 - Rebuilt and installed; `codesign -v` passes and the installed cardset matches `data/`. Not checked on screen in the app; the Android build was not redone. Committed and pushed on `android-spike` on 2026-11-29.
 - Later the same day: the 13 club faces changed again in `hi-res-standard/`; copied, rebuilt and installed the same way. Hearts and diamonds are still unchanged.
+
+## 150. Cardset: Hi-Res Standard hearts and diamonds updated (2026-12-01)
+
+- Copied the 26 new heart and diamond faces from `hi-res-standard/` into `data/cardset-hi-res-standard`. Clubs, spades, jokers and backs in the source folder were already identical to the committed ones.
+- Rebuilt (arm64, ad-hoc signed) and installed; `codesign -v` passes and the installed cardset matches `data/`. Not checked on screen in the app; the Android build was not redone. Not committed.
+- Later on 2026-12-01: all 13 heart faces and the six of diamonds changed again in `hi-res-standard/`; copied, rebuilt and installed the same way. Not committed.
