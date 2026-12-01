@@ -746,7 +746,9 @@ class Application:
                         self.menubar.updateBackgroundImagesMenu()
                 return 1
         #
-        if progress is None and not noprogress:
+        # The Kivy UI has no progress window (its progress bar is a dummy)
+        # and no winfo_x/winfo_y.
+        if progress is None and not noprogress and TOOLKIT != 'kivy':
             progress_rect = (
                 self.top.winfo_x(), self.top.winfo_y(),
                 self.top.winfo_width(), self.top.winfo_height()
